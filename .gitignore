@@ -1,0 +1,13 @@
+# Python virtual environment
+pyvenv.cfg
+Lib/
+Scripts/
+__pycache__/
+*.pyc
+
+# Java build files
+target/
+*.class
+
+# SECRETS - DO NOT REMOVE
+.env
